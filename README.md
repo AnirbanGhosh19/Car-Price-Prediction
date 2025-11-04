@@ -1,8 +1,8 @@
-Car Price Prediction
-Overview
+#Car Price Prediction
+#Overview
 This project uses machine learning to predict car selling prices based on various features such as fuel type, seller type, transmission type, and present price. The dataset is processed, analyzed, and visualized before training a Linear Regression model.
 
-Dataset
+#Dataset
 The dataset used in this project contains various attributes of used cars, including:
 
 Car_Name: The name of the car model
