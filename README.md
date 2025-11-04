@@ -1,8 +1,9 @@
-#Car Price Prediction
-#Overview
+# Car Price Prediction
+
+# Overview
 This project uses machine learning to predict car selling prices based on various features such as fuel type, seller type, transmission type, and present price. The dataset is processed, analyzed, and visualized before training a Linear Regression model.
 
-#Dataset
+# Dataset
 The dataset used in this project contains various attributes of used cars, including:
 
 Car_Name: The name of the car model
@@ -23,7 +24,7 @@ Transmission: Type of transmission (Manual or Automatic)
 
 Owner: Number of previous owners
 
-Features & Functionality
+# Features & Functionality
 Data Preprocessing
 Loads the dataset using Pandas.
 
@@ -39,7 +40,7 @@ Splits the data into features (X) and target variable (y).
 
 Standardizes numerical features using StandardScaler.
 
-Data Visualization
+# Data Visualization
 Categorical Data Analysis
 Visualizes the distribution of Fuel_Type, Seller_Type, and Transmission with respect to Selling_Price using bar charts and seaborn bar plots.
 
@@ -49,12 +50,12 @@ Displays the relationship between numerical features.
 Regression Plot
 
 Shows the correlation between Present_Price and Selling_Price.
-Model Training & Evaluation
+# Model Training & Evaluation
 Splits the dataset into training (70%) and test (30%) sets.
 
 Trains a Linear Regression model using sklearn.linear_model.LinearRegression.
 
-Evaluates the model using:
+# Evaluates the model using:
 
 Mean Absolute Error (MAE)
 
@@ -64,7 +65,7 @@ R² Score
 
 Compares predicted and actual prices using a seaborn regression plot.
 
-How to Use
+# How to Use
 Clone the repository:
 
 Navigate to the project directory:
@@ -73,7 +74,7 @@ Install dependencies:
 
 Run the script:
 
-Dependencies
+# Dependencies
 Ensure you have the following Python libraries installed:
 
 pandas
@@ -88,7 +89,7 @@ scikit-learn
 
 You can install them using:
 
-Results
+# Results
 The model provides insights into which features influence car prices the most.
 
 The trained Linear Regression model predicts car prices with reasonable accuracy.
